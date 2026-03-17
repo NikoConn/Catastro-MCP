@@ -159,8 +159,8 @@ A property query returns:
 ## Official API
 
 This MCP uses the Cadastre's free web services:
-- Documentation: https://www.catastro.hazienda.gob.es/ws/Webservices_Libres.pdf
-- WSDL: http://ovc.catastro.meh.es/OVCServWeb/OVCWcfCallejero/COVCCallejero.svc
+- Documentation: [https://www.catastro.hazienda.gob.es/ws/Webservices_Libres.pdf](https://www.catastro.hacienda.gob.es/ws/Webservices_Libres.pdf)
+- WSDL: [http://ovc.catastro.meh.es/OVCServWeb/OVCWcfCallejero/COVCCallejero.svc](http://ovc.catastro.meh.es/OVCServWeb/OVCWcfCallejero/COVCCallejero.svc)
 
 ## License
 
